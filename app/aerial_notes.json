@@ -2,6 +2,19 @@
   "prompt_after_days": 30,
   "releases": [
     {
+      "v": "2.46",
+      "date": "2026-12-19",
+      "prompt_after_days": 0,
+      "zh": [
+        "修复开机桌面启动过快、Wi-Fi 尚未就绪时顶部公告拉取失败后需等待 5 分钟才更新的问题：联网瞬间立刻自动拉取最新云端公告",
+        "新增云端公告本地持久化缓存：每次开机首帧即刻展示最新公告，不再闪回内置默认文案，并优先走高速直连线路"
+      ],
+      "en": [
+        "Fixed an issue where fast cold boots caused the top announcement fetch to fail before Wi-Fi connected and wait 5 minutes to retry; now refreshes immediately on network connect",
+        "Added persistent local caching for cloud announcements so every cold boot displays the latest notice on Frame 1, preferring direct GitHub CDN first"
+      ]
+    },
+    {
       "v": "2.45",
       "date": "2026-12-19",
       "prompt_after_days": 0,
