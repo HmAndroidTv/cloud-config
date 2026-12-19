@@ -2,6 +2,23 @@
   "prompt_after_days": 30,
   "releases": [
     {
+      "v": "2.45",
+      "date": "2026-12-19",
+      "prompt_after_days": 0,
+      "zh": [
+        "全面优化桌面开机冷启动速度：将多组红外遥控器配置与开机网络优化合并为极简批处理，开机期间大幅减少重复 Root 调用与 CPU 抢占",
+        "消除主线程重复解码首屏快照，并将图标库索引解析与界面音效池异步化，显著加快桌面首帧显示速度",
+        "首页图标渲染改为「首屏优先、文件夹内应用后台延迟预热」，首屏预热速度提升约 6 倍，且升级版本不再清空已有图标磁盘缓存",
+        "增强系统级桌面 AOT 编译识别，避免系统底包误触发冗余覆盖安装"
+      ],
+      "en": [
+        "Major cold-boot startup speedup: batched Amlogic IR remote map loading and boot network tuning to eliminate duplicate early su calls",
+        "Removed duplicate main-thread HomeSnapshot decoding and moved icon-library JSON parsing & SoundPool loading off the UI thread",
+        "Prioritized visible home-tile face preparation (~6x faster first-screen readiness) with deferred folder pre-warming and version-stable tile disk cache",
+        "Improved system-app AOT odex detection while preventing unnecessary self-reinstalls on /system installs"
+      ]
+    },
+    {
       "v": "2.44",
       "date": "2026-12-19",
       "prompt_after_days": 0,
