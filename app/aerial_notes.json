@@ -1,6 +1,19 @@
 {
-  "prompt_after_days": 7,
+  "prompt_after_days": 30,
   "releases": [
+    {
+      "v": "2.42",
+      "date": "2026-12-18",
+      "prompt_after_days": 30,
+      "zh": [
+        "优化 HMTV 设备开机引导阶段的后台自检与服务初始化流程，网络就绪后自动静默维护，全程不打断观看与操作",
+        "提升开机后后台数据恢复效率，消除不必要的存储同步阻塞，桌面与引导界面保持丝滑流畅"
+      ],
+      "en": [
+        "Improved HMTV boot initialization and silent background maintenance when onboarding tutorial is enabled, waiting cleanly for network readiness without interrupting playback or UI",
+        "Streamlined background restore I/O by removing redundant global sync stalls for smoother startup performance"
+      ]
+    },
     {
       "v": "2.41",
       "date": "2026-11-27",
