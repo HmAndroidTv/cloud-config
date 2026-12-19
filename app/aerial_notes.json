@@ -2,6 +2,21 @@
   "prompt_after_days": 30,
   "releases": [
     {
+      "v": "2.44",
+      "date": "2026-12-19",
+      "prompt_after_days": 0,
+      "zh": [
+        "一键全面优化新增「彻底禁用安全模式」，防止用户插拔电源或误按遥控器进入安全模式导致软件消失",
+        "一键全面优化新增「开机极速提速」：自动将老版本开机脚本升级为增量缓存模式，彻底消除开机后前 80 秒卡顿问题，开机脚本耗时降至 2 秒以内",
+        "一键全面优化新增禁用系统内置投屏（Miracast）与厂商 OTA 后台干扰服务，并保护 TWRP 恢复环境，同时完整保留 YouTube 与系统 WebView"
+      ],
+      "en": [
+        "Master One-Click Boost now permanently disables Android Safe Mode to prevent accidental entry during power cycles",
+        "Master One-Click Boost now upgrades legacy boot scripts to incremental fast-boot mode, eliminating the 80-second post-boot lag (<2s startup)",
+        "Master One-Click Boost now disables stock Miracast & vendor OTA interference daemons while preserving YouTube, Chrome WebView, and TWRP"
+      ]
+    },
+    {
       "v": "2.43",
       "date": "2026-12-19",
       "prompt_after_days": 0,
