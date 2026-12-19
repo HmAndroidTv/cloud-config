@@ -2,6 +2,21 @@
   "prompt_after_days": 30,
   "releases": [
     {
+      "v": "2.43",
+      "date": "2026-12-19",
+      "prompt_after_days": 0,
+      "zh": [
+        "桌面顶部公告全新支持遥控器选中查看全文：在第一排图标按「上」即可聚焦公告胶囊，按「OK」弹出大字毛玻璃完整公告卡片，方便长辈清晰阅读微信号、电话与活动详情",
+        "重构公告滚动引擎为预烘焙文字位图 GPU 贴图 + 20fps 流畅节流，单帧耗时从 27ms 骤降至 9ms，显著降低 CPU 占用与机身发热",
+        "新增无操作 3 轮后自动 0% CPU 休眠机制（按遥控器任意键立刻唤醒继续滚动），兼顾流畅视觉与待机低温省电"
+      ],
+      "en": [
+        "Top announcement capsule is now focusable with the remote: press Up from the top row and press OK to open a large, readable full-text announcement card",
+        "Rebuilt announcement marquee using a pre-rendered GPU bitmap blit at 20fps, cutting frame render time from 27ms to 9ms and dramatically lowering idle CPU and heat",
+        "Automatically enters 0% CPU idle sleep after 3 scroll cycles when untouched, waking instantly on the next remote key press"
+      ]
+    },
+    {
       "v": "2.42",
       "date": "2026-12-18",
       "prompt_after_days": 30,
